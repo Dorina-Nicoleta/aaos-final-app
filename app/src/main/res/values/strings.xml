@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AAOSFinalApp</string>
+
+    <string name="speed">Speed</string>
+    <string name="speed_unavailable">Speed unavailable</string>
+    <string name="speed_default">0.0 km/h</string>
+
+    <string name="gear">Gear</string>
+    <string name="gear_default">P (Park)</string>
+
+    <string name="fuel_level">Fuel Level</string>
+    <string name="fuel_default">15000</string>
+    <string name="fuel_unavailable">Fuel unavailable</string>
+
+    <string name="car_manufacturer">Car Manufacturer</string>
+    <string name="manufacturer_default">BMW</string>
+    <string name="manufacturer_unavailable">Manufacturer unavailable</string>
+
+    <string name="car_model">Car Model</string>
+    <string name="model_default">M4</string>
+    <string name="model_unavailable">Manufacturer unavailable</string>
+
+    <string name="model_year">Model Year</string>
+    <string name="model_year_default">2024</string>
+    <string name="model_year_unavailable">Manufacturer unavailable</string>
+</resources>
